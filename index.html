@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Product Page</title>
+</head>
+<body>
+
+<div class="product-container">
+    <!-- বাম পাশের থাম্বনেইল -->
+    <div class="thumbnails" id="thumbnailList">
+        <img src="photo-1542291026-7eec264c27ff.jpg" class="active" onclick="changeImage(this)">
+        <img src="photo-1505740420928-5e560c06d30e.jpg" onclick="changeImage(this)">
+        <img src="photo-1517336714731-489689fd1ca8.jpg" onclick="changeImage(this)">
+        <img src="photo-1517336714731-489689fd1ca8.jpg" onclick="changeImage(this)">
+        <img src="photo-1523275335684-37898b6baf30.jpg" onclick="changeImage(this)">
+        <img src="photo-1590874103328-eac38a683ce7.jpg" onclick="changeImage(this)">
+        <img src="photo-1505740420928-5e560c06d30e.jpg" onclick="changeImage(this)">
+        <img src="photo-1517336714731-489689fd1ca8.jpg" onclick="changeImage(this)">
+        <img src="photo-1523275335684-37898b6baf30.jpg" onclick="changeImage(this)">
+        <img src="photo-1590874103328-eac38a683ce7.jpg" onclick="changeImage(this)">
+    </div>
+<div class="main-image">
+        <img id="mainImage" src="photo-1542291026-7eec264c27ff.jpg" alt="Nike Shoe">
+    </div>
+
+    <div class="details">
+        <p class="category">Sustainable Materials</p>
+        <h1>Nike Revolution 8</h1>
+        <p class="sub-title">Men's Road Running Shoes</p>
+        
+        <div class="price-container">
+            <span class="price" id="sellingPrice">৳ 0</span>
+            <span class="original-price" id="originalPrice">৳ 0</span>
+            <span class="discount-badge" id="discountBadge">0% OFF</span>
+        </div>
+        
+        <div class="size-section">
+            <div class="size-header"><span>Select Size</span></div>
+            <div class="size-grid">
+                <button>UK 6</button> 
+                <button>UK 6.5</button>
+                <button>UK 7</button> 
+                <button>UK 7.5</button>
+            </div>
+        </div>
+
+        <button class="btn-bag">Add to Bag</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
